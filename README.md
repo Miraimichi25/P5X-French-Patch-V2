@@ -1,6 +1,12 @@
 # P5X-French-Patch-V2
 La V2 du projet de traduction de P5X en français. La V2 fait une traduction plus rapide et pertinente par IA.
 
+Preview :
+
+https://www.youtube.com/watch?v=x-Ee9r_PC6g
+
+https://www.youtube.com/watch?v=dB0TYjfbShE
+
 🎭 Guide complet : P5X (version TW) en français
 
 Ce guide couvre tout : ce qu'il faut préparer et télécharger, comment tout installer et configurer,
