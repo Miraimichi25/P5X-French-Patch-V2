@@ -26,6 +26,7 @@ Tu installes donc deux choses : le pack (les textes déjà traduits) et le serve
 une seule fois par texte).
 ---
 📋 PARTIE 0 — Avant de commencer
+
 ✅ Check-list de ce qu'il te faut
 ☐ Un PC Windows 10 ou 11 (64 bits)
 ☐ Beaucoup d'espace disque libre
@@ -33,8 +34,8 @@ une seule fois par texte).
 ☐ Un compte Google ou e-mail pour créer ton compte de jeu
 ☐ Un moyen de paiement (carte, Apple Pay ou Google Pay) pour un petit crédit API (5 $ suffisent pour démarrer), ou un PC assez puissant pour un modèle local gratuit
 ☐ Un compte Discord (pour récupérer les fichiers du mod)
+
 🔑 Les 3 comptes à créer
-Compte	Pour quoi	Où
 🎮 Compte du jeu	Jouer	Créé depuis le launcher, à l'installation
 💬 Compte Discord	Télécharger le mod	discord.com
 🤖 Compte API Claude	La « voix » du serveur de traduction	platform.claude.com
